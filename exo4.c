@@ -17,6 +17,10 @@ int main(){
     }else
     if(moy>=16)
         printf("vous avez la mention tres bien");
+    else{
+    if(moy<=8)
+        printf("vous avezredouble");
+    }
 
 return 0;
 }
